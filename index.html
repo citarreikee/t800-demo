@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="data:," />
+    <title>Particle Wave Plane</title>
+    <script type="module" crossorigin src="/assets/index-CGQLs4LY.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-Ciuy8drb.css">
+  </head>
+  <body>
+    <div id="loader" class="loader">
+      <div class="loader-panel">
+        <div class="loader-title">T800</div>
+        <div class="loader-track">
+          <div id="loaderBar" class="loader-bar"></div>
+        </div>
+        <div id="loaderText" class="loader-text">Loading 0%</div>
+      </div>
+    </div>
+    <div class="stage-chrome" aria-hidden="true">
+      <div class="corner corner-tl"></div>
+      <div class="corner corner-tr"></div>
+      <div class="corner corner-bl"></div>
+      <div class="corner corner-br"></div>
+      <div class="scan-readout">T800 // PARTICLE RETARGET SHOWCASE</div>
+    </div>
+    <div id="completionFlash" class="completion-flash" aria-hidden="true"></div>
+    <div id="transitionOverlay" class="transition-overlay" aria-hidden="true">
+      <div class="transition-rings"></div>
+      <div class="transition-copy">
+        <span id="transitionKicker">DEPLOYMENT SEQUENCE</span>
+        <strong id="transitionTitle">Crossing Simulation Boundary</strong>
+      </div>
+    </div>
+    <div class="hud">
+      <div class="hud-panel hero-copy">
+        <div id="stageEyebrow" class="eyebrow">Particle Training Space</div>
+        <h1 id="stageTitle">T800 Motion Retarget Lab</h1>
+        <p id="stageDescription">A cubic particle field is waiting to be assembled into the T800 digital twin.</p>
+      </div>
+      <div class="hud-panel status-panel">
+        <div class="status-label">Mission State</div>
+        <div class="status-row"><span>World</span><strong id="stageStatus">Particle World</strong></div>
+        <div class="status-row"><span>Adapter</span><strong id="trainingStatus">Not Started</strong></div>
+        <div class="status-track"><div id="trainingBar" class="status-bar"></div></div>
+        <div class="status-hint">Official BVH → T800 execution layer</div>
+      </div>
+    </div>
+    <div class="controls">
+      <div class="primary-actions">
+        <button id="assembleButton" class="action-button action-primary" type="button"><span>01</span>Assemble T800</button>
+        <button id="trainButton" class="action-button action-training" type="button"><span>02</span>Train Adapter</button>
+        <button id="deployButton" class="action-button action-deploy" type="button"><span>03</span>Deploy Real World</button>
+      </div>
+      <div class="motion-section motion-section-official">
+        <div class="motion-title"><span>Official Dataset</span><em>Source clips</em></div>
+        <div id="officialMotionButtons" class="motion-buttons" aria-label="Official T800 actions"></div>
+      </div>
+      <div class="motion-section motion-section-check">
+        <div class="motion-title"><span>Adapted Check</span><em>Unlocked after training</em></div>
+        <div id="checkMotionButtons" class="motion-buttons" aria-label="Adapted T800 actions"></div>
+      </div>
+    </div>
+    <canvas id="scene"></canvas>
+  </body>
+</html>
